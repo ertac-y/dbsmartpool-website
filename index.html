@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>dbSmartPool · Akıllı havuz sistemleri</title>
+  <meta name="description" content="Akıllı havuz sistemleri. 7/24 takip, uzaktan kontrol ve ölçüme dayalı bakım.">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <main class="page">
+    <div class="bg" aria-hidden="true">
+      <img class="bg__img" src="assets/img/hero.jpg" alt="">
+      <div class="bg__shade"></div>
+    </div>
+
+    <div class="top">
+      <header class="topbar">
+        <a class="logo" href="./" aria-label="dbSmartPool ana sayfa">
+          <span class="logo__mark">
+            <img src="assets/img/logo-mark@2x.png" srcset="assets/img/logo-mark@2x.png 2x, assets/img/logo-mark@3x.png 3x" width="67" height="50" alt="">
+          </span>
+          <img class="logo__word" src="assets/img/logo-smartpool.svg" alt="dbSmartPool">
+        </a>
+        <p class="pill status status--top">
+          <span class="dot"><img src="assets/icons/dot.svg" alt=""></span>
+          Web sitemiz yapım aşamasında
+        </p>
+      </header>
+
+      <section class="headline">
+        <p class="pill status status--mobile">
+          <span class="dot"><img src="assets/icons/dot.svg" alt=""></span>
+          Web sitemiz yapım aşamasında
+        </p>
+        <h1>Havuzunuz<br>kendini anlatıyor!</h1>
+        <p class="lead">Akıllı havuz sistemleri. 7/24 takip, uzaktan kontrol ve ölçüme dayalı bakım.</p>
+      </section>
+    </div>
+
+    <div class="bottom">
+      <div class="bottom__row">
+        <section class="contact">
+          <p class="contact__title">Bilgi ve keşif randevusu için bize ulaşın</p>
+          <div class="contact__list">
+            <a class="contact__btn contact__btn--primary" href="https://wa.me/905334511081?text=Merhaba%2C%20ak%C4%B1ll%C4%B1%20havuz%20sistemi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan ulaşın: 0533 451 10 81">
+              <span class="contact__icon"><img src="assets/icons/whatsapp.svg" alt=""></span>
+              <span class="contact__label">WhatsApp'tan ulaşın</span>
+              <svg class="contact__arrow" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9h11m0 0L10 4.5M14.5 9 10 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="glass contact__btn contact__btn--secondary" href="mailto:info@dbsmartpool.com?subject=Ke%C5%9Fif%20randevusu" data-copy="info@dbsmartpool.com" aria-label="E-posta gönderin: info@dbsmartpool.com">
+              <span class="contact__icon"><img class="contact__mail" src="assets/icons/mail.svg" alt=""></span>
+              <span class="contact__label">E-posta gönderin</span>
+              <svg class="contact__arrow" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3.5 9h11m0 0L10 4.5M14.5 9 10 13.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </section>
+
+        <aside class="glass panel" aria-label="Canlı havuz paneli örneği">
+          <div class="panel__head">
+            <span class="panel__live"><span class="dot"><img src="assets/icons/dot.svg" alt=""></span>Canlı · Havuz</span>
+          </div>
+
+          <div class="health" role="img" aria-label="Havuz sağlığı yüzde 98">
+            <div class="health__row">
+              <span class="health__label">Havuz sağlığı</span>
+              <span class="health__value"><small>%</small><span class="count" data-to="98">98</span></span>
+            </div>
+            <div class="health__track"><span class="health__bar"></span></div>
+          </div>
+
+          <div class="panel__values">
+            <div class="metric"><span class="metric__label">pH</span><span class="metric__value"><span class="count" data-from="6" data-to="7.2" data-decimals="1">7,2</span></span></div>
+            <span class="panel__divider"></span>
+            <div class="metric"><span class="metric__label">ORP</span><span class="metric__value"><span class="count" data-to="650">650</span><small>mV</small></span></div>
+            <span class="panel__divider"></span>
+            <div class="metric"><span class="metric__label">Su</span><span class="metric__value"><span class="count" data-to="27">27</span><small>°C</small></span></div>
+          </div>
+
+          <hr class="panel__line">
+
+          <div class="device is-on" data-on="Açık · uzaktan kontrol" data-off="Kapalı · uzaktan kontrol">
+            <div class="device__info">
+              <span class="device__icon device__icon--lamp">
+                <span class="lamp">
+                  <span style="inset:10%"><img src="assets/icons/lamp-v0.svg" alt=""></span>
+                  <span style="inset:9.5%"><img src="assets/icons/lamp-v1.svg" alt=""></span>
+                  <span style="inset:20.5%"><img src="assets/icons/lamp-v2.svg" alt=""></span>
+                  <span style="inset:23%"><img src="assets/icons/lamp-v3.svg" alt=""></span>
+                  <span style="inset:24%"><img src="assets/icons/lamp-v4.svg" alt=""></span>
+                  <span style="inset:25.25% 25.25% 25.25% 25.35%"><img src="assets/icons/lamp-group.svg" alt=""></span>
+                  <span style="inset:47.8% 82.3% 47.8% 13.3%"><img src="assets/icons/lamp-v5.svg" alt=""></span>
+                  <span style="inset:49% 83.5% 49% 14.5%"><img src="assets/icons/lamp-v6.svg" alt=""></span>
+                  <span style="inset:47.8% 13.3% 47.8% 82.3%"><img src="assets/icons/lamp-v7.svg" alt=""></span>
+                  <span style="inset:49% 14.5% 49% 83.5%"><img src="assets/icons/lamp-v6.svg" alt=""></span>
+                  <span class="lamp__glow"><img src="assets/icons/lamp-glow.svg" alt=""></span>
+                </span>
+              </span>
+              <span class="device__text"><strong id="lbl-light">Havuz ışığı</strong><span class="device__state">Açık · uzaktan kontrol</span></span>
+            </div>
+            <button type="button" class="toggle" role="switch" aria-checked="true" aria-labelledby="lbl-light"></button>
+          </div>
+
+          <div class="device is-on" data-on="Çalışıyor · uzaktan kontrol" data-off="Durdu · uzaktan kontrol">
+            <div class="device__info">
+              <span class="device__icon device__icon--motor"><img src="assets/icons/motor.svg" alt=""></span>
+              <span class="device__text"><strong id="lbl-pump">Havuz pompası</strong><span class="device__state">Çalışıyor · uzaktan kontrol</span></span>
+            </div>
+            <button type="button" class="toggle" role="switch" aria-checked="true" aria-labelledby="lbl-pump"></button>
+          </div>
+        </aside>
+      </div>
+
+      <footer class="footer">© 2026 dbSmartPool. Tüm hakları saklıdır.</footer>
+    </div>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <script>
+    document.querySelectorAll('.device').forEach(function (device) {
+      var toggle = device.querySelector('.toggle');
+      var state = device.querySelector('.device__state');
+      toggle.addEventListener('click', function () {
+        var on = toggle.getAttribute('aria-checked') !== 'true';
+        toggle.setAttribute('aria-checked', String(on));
+        device.classList.toggle('is-on', on);
+        state.textContent = on ? device.dataset.on : device.dataset.off;
+      });
+    });
+
+    // Canlı panel: açılışta rakamlar sayarak belirir
+    (function () {
+      var counters = document.querySelectorAll('.count');
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function format(value, decimals) {
+        return value.toLocaleString('tr-TR', { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+      }
+      function easeOutQuart(t) { return 1 - Math.pow(1 - t, 4); }
+
+      var healthBar = document.querySelector('.health__bar');
+      function render(el, value, decimals) {
+        el.textContent = format(value, decimals);
+        if (el.closest('.health')) healthBar.style.transform = 'scaleX(' + value / 100 + ')';
+      }
+
+      counters.forEach(function (el) {
+        render(el, parseFloat(el.dataset.from || 0), +(el.dataset.decimals || 0));
+      });
+
+      function run() {
+        document.documentElement.classList.add('panel-ready');
+        if (reduce) {
+          counters.forEach(function (el) {
+            render(el, parseFloat(el.dataset.to), +(el.dataset.decimals || 0));
+          });
+          return;
+        }
+        counters.forEach(function (el, i) {
+          var from = parseFloat(el.dataset.from || 0);
+          var to = parseFloat(el.dataset.to);
+          var decimals = +(el.dataset.decimals || 0);
+          var duration = 2800;
+          var delay = 300 + i * 200;
+          var start;
+          function tick(now) {
+            if (!start) start = now;
+            var t = Math.min((now - start) / duration, 1);
+            render(el, from + (to - from) * easeOutQuart(t), decimals);
+            if (t < 1) requestAnimationFrame(tick);
+          }
+          setTimeout(function () { requestAnimationFrame(tick); }, delay);
+        });
+      }
+
+      // Canlı veri: sayma bittikten sonra değerler ara ara küçük oynamalarla güncellenir
+      var liveDot = document.querySelector('.panel__live .dot');
+      var phEl = document.querySelector('.count[data-decimals="1"]');
+      var orpEl = document.querySelector('.count[data-to="650"]');
+      function setValue(el, value, decimals) {
+        if (el.textContent === format(value, decimals)) return;
+        render(el, value, decimals);
+        el.classList.remove('is-updated');
+        void el.offsetWidth;
+        el.classList.add('is-updated');
+      }
+      function liveTick() {
+        liveDot.classList.remove('is-ping');
+        void liveDot.offsetWidth;
+        liveDot.classList.add('is-ping');
+        setValue(orpEl, 650 + Math.round(Math.random() * 8 - 4), 0);
+        if (Math.random() < 0.3) setValue(phEl, Math.random() < 0.5 ? 7.1 : 7.3, 1);
+        else setValue(phEl, 7.2, 1);
+      }
+      function startLive() {
+        if (reduce) return;
+        setTimeout(function () {
+          liveTick();
+          setInterval(liveTick, 3000);
+        }, 4200);
+      }
+
+      var fontsReady = document.fonts ? document.fonts.ready : Promise.resolve();
+      Promise.race([fontsReady, new Promise(function (r) { setTimeout(r, 600); })]).then(function () {
+        run();
+        startLive();
+      });
+    })();
+
+    // E-posta: program açılmazsa diye adresi panoya da kopyala
+    var toast = document.querySelector('.toast');
+    var toastTimer;
+    function showToast(text) {
+      toast.textContent = text;
+      toast.classList.add('is-visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toast.classList.remove('is-visible'); }, 3200);
+    }
+    function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(area);
+        ok ? resolve() : reject();
+      });
+    }
+    document.querySelectorAll('[data-copy]').forEach(function (link) {
+      link.addEventListener('click', function () {
+        var address = link.dataset.copy;
+        copyText(address).then(
+          function () { showToast(address + ' kopyalandı'); },
+          function () { showToast('E-posta: ' + address); }
+        );
+      });
+    });
+  </script>
+</body>
+</html>
