@@ -378,3 +378,40 @@ h1, p { margin: 0; }
   .metric__value { font-size: 22px; }
   .panel { padding: 16px; }
 }
+
+/* ---------- Geniş ama alçak ekranlar (dizüstü, küçültülmüş pencere) ----------
+   Panel sağ sütuna, başlığın yanına geçer; yazı ve boşluklar ekran yüksekliğine göre küçülür.
+   Böylece içerik tek ekrana sığar. 1440×900 gibi yeterince yüksek ekranlarda devreye girmez. */
+@media (min-width: 900px) and (max-height: 800px) {
+  .page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(330px, 32vw, 400px);
+    grid-template-rows: auto auto 1fr auto auto;
+    grid-template-areas:
+      "topbar   topbar"
+      "headline panel"
+      ".        panel"
+      "contact  panel"
+      "footer   footer";
+    column-gap: clamp(32px, 4vw, 48px);
+    row-gap: clamp(12px, 3vh, 28px);
+    padding: clamp(20px, 5vh, 44px) clamp(32px, 5.5vw, 80px);
+  }
+  .top, .bottom, .bottom__row { display: contents; }
+  .topbar { grid-area: topbar; }
+  .headline { grid-area: headline; gap: clamp(10px, 2.4vh, 24px); }
+  .contact { grid-area: contact; flex: none; min-width: 0; gap: clamp(10px, 2vh, 20px); align-self: end; }
+  .panel {
+    grid-area: panel; align-self: end; width: auto;
+    gap: clamp(8px, 1.7vh, 16px);
+    padding: clamp(14px, 2.4vh, 20px) 20px;
+  }
+  .footer { grid-area: footer; }
+
+  .logo { width: clamp(180px, 6.2vh + 140px, 259.557px); height: auto; aspect-ratio: 259.557 / 50; }
+  .headline h1 { font-size: clamp(40px, min(10.5vh, 5.4vw), 90px); }
+  .lead { font-size: clamp(16px, 2.7vh, 22px); }
+  .contact__title { font-size: clamp(14px, 2.2vh, 17px); }
+  .contact__btn { padding: clamp(8px, 1.5vh, 12px) 18px clamp(8px, 1.5vh, 12px) clamp(8px, 1.5vh, 12px); font-size: 16px; }
+  .contact__icon { width: clamp(34px, 5.5vh, 44px); height: clamp(34px, 5.5vh, 44px); border-radius: 11px; }
+}
